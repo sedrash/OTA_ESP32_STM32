@@ -1,0 +1,11 @@
+../X-CUBE-AI/App/network_4.c:643:9:ai_network_4_get_info	152	static
+../X-CUBE-AI/App/network_4.c:690:9:ai_network_4_get_report	152	static
+../X-CUBE-AI/App/network_4.c:737:10:ai_network_4_get_error	0	static
+../X-CUBE-AI/App/network_4.c:744:10:ai_network_4_create	16	static
+../X-CUBE-AI/App/network_4.c:790:12:ai_network_4_inputs_get	0	static
+../X-CUBE-AI/App/network_4.c:801:12:ai_network_4_outputs_get	0	static
+../X-CUBE-AI/App/network_4.c:812:11:ai_network_4_destroy	0	static
+../X-CUBE-AI/App/network_4.c:819:9:ai_network_4_init	24	static
+../X-CUBE-AI/App/network_4.c:755:10:ai_network_4_create_and_init	88	static
+../X-CUBE-AI/App/network_4.c:836:8:ai_network_4_run	0	static
+../X-CUBE-AI/App/network_4.c:844:8:ai_network_4_forward	0	static

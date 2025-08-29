@@ -1,0 +1,21 @@
+{
+    "project_name":       "bootloader",
+    "project_path":       "/home/sedra/esp-idf-v4.4.4/components/bootloader/subproject",
+    "build_dir":          "/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/build/bootloader",
+    "config_file":        "/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/sdkconfig",
+    "config_defaults":    "",
+    "app_elf":            "bootloader.elf",
+    "app_bin":            "bootloader.bin",
+    "git_revision":       "v4.4.4-dirty",
+    "target":             "esp32",
+    "rev":                "0",
+    "phy_data_partition": "",
+    "monitor_baud" :      "115200",
+    "monitor_toolprefix": "xtensa-esp32-elf-",
+    "config_environment" : {
+        "COMPONENT_KCONFIGS" : "/home/sedra/esp-idf-v4.4.4/components/efuse/Kconfig;/home/sedra/esp-idf-v4.4.4/components/esp32/Kconfig;/home/sedra/esp-idf-v4.4.4/components/esp_common/Kconfig;/home/sedra/esp-idf-v4.4.4/components/esp_hw_support/Kconfig;/home/sedra/esp-idf-v4.4.4/components/esp_system/Kconfig;/home/sedra/esp-idf-v4.4.4/components/freertos/Kconfig;/home/sedra/esp-idf-v4.4.4/components/hal/Kconfig;/home/sedra/esp-idf-v4.4.4/components/log/Kconfig;/home/sedra/esp-idf-v4.4.4/components/newlib/Kconfig;/home/sedra/esp-idf-v4.4.4/components/spi_flash/Kconfig",
+        "COMPONENT_KCONFIGS_PROJBUILD" : "/home/sedra/esp-idf-v4.4.4/components/bootloader/Kconfig.projbuild;/home/sedra/esp-idf-v4.4.4/components/esp_rom/Kconfig.projbuild;/home/sedra/esp-idf-v4.4.4/components/esptool_py/Kconfig.projbuild;/home/sedra/esp-idf-v4.4.4/components/partition_table/Kconfig.projbuild"
+    },
+    "build_components" : [ "bootloader", "bootloader_support", "efuse", "esp32", "esp_common", "esp_hw_support", "esp_rom", "esp_system", "esptool_py", "freertos", "hal", "log", "main", "micro-ecc", "newlib", "partition_table", "soc", "spi_flash", "xtensa", "" ],
+    "build_component_paths" : [ "/home/sedra/esp-idf-v4.4.4/components/bootloader", "/home/sedra/esp-idf-v4.4.4/components/bootloader_support", "/home/sedra/esp-idf-v4.4.4/components/efuse", "/home/sedra/esp-idf-v4.4.4/components/esp32", "/home/sedra/esp-idf-v4.4.4/components/esp_common", "/home/sedra/esp-idf-v4.4.4/components/esp_hw_support", "/home/sedra/esp-idf-v4.4.4/components/esp_rom", "/home/sedra/esp-idf-v4.4.4/components/esp_system", "/home/sedra/esp-idf-v4.4.4/components/esptool_py", "/home/sedra/esp-idf-v4.4.4/components/freertos", "/home/sedra/esp-idf-v4.4.4/components/hal", "/home/sedra/esp-idf-v4.4.4/components/log", "/home/sedra/esp-idf-v4.4.4/components/bootloader/subproject/main", "/home/sedra/esp-idf-v4.4.4/components/bootloader/subproject/components/micro-ecc", "/home/sedra/esp-idf-v4.4.4/components/newlib", "/home/sedra/esp-idf-v4.4.4/components/partition_table", "/home/sedra/esp-idf-v4.4.4/components/soc", "/home/sedra/esp-idf-v4.4.4/components/spi_flash", "/home/sedra/esp-idf-v4.4.4/components/xtensa", "" ]
+}

@@ -1,0 +1,10 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/ota_bridge/build/x509_crt_bundle.S
+

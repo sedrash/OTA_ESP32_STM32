@@ -1,0 +1,144 @@
+2025-08-24 23:48:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:48:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:48:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:48:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:48:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:48:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:48:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:48:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:48:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:48:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:48:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:48:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:48:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:48:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:48:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:48:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:49:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:49:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:49:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:49:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:49:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:49:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:49:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:49:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:49:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:49:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:49:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:49:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:49:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:49:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:49:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:49:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:50:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:50:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:50:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:50:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:50:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:50:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:50:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:50:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:50:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:50:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:50:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:50:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:50:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:50:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:50:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:50:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:51:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:51:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:51:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:51:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:51:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:51:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:51:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:51:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:51:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:51:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:51:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:51:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:51:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:51:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:51:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:51:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:52:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:52:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:52:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:52:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:52:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:52:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:52:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:52:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:52:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:52:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:52:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:52:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:52:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:52:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:52:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:52:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:53:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:53:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:53:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:53:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:53:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:53:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:53:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:53:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:53:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:53:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:53:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:53:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:53:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:53:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:53:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:53:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:54:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:54:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:54:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:54:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:54:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:54:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:54:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:54:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:54:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:54:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:54:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:54:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:54:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:54:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:54:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:54:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:55:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:55:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:55:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:55:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:55:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:55:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:55:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:55:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:55:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:55:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:55:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:55:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:55:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:55:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:55:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:55:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:56:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:56:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:56:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:56:01,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:56:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:56:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:56:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:56:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:56:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:56:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:56:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:56:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:56:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:56:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:56:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:56:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:57:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:57:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:57:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:57:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:57:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:57:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:57:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:57:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:57:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:57:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:57:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:57:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:57:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:57:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:57:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:57:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:58:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:58:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:58:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:58:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:58:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:58:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:58:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:58:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:58:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:58:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:58:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:58:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:58:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:58:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:58:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:58:31,889 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:59:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:59:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:59:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:59:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:59:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:59:01 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:59:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:59:01,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:59:31,890 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:59:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2025-08-24 23:59:31,891 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2025-08-24 23:59:31,891 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-08-24 23:59:31,891 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Aug 24, 2025 11:59:31 PM java.util.prefs.FileSystemPreferences syncWorld
+2025-08-24 23:59:31,891 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2025-08-24 23:59:31,891 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

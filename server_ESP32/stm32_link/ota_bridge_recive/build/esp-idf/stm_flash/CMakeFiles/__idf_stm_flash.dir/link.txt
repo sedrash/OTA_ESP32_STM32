@@ -1,0 +1,2 @@
+/home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/bin/xtensa-esp32-elf-ar qc libstm_flash.a CMakeFiles/__idf_stm_flash.dir/stm_flash.c.obj
+/home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/bin/xtensa-esp32-elf-ranlib libstm_flash.a

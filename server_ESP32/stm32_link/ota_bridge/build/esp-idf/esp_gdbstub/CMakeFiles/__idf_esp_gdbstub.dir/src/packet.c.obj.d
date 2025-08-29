@@ -1,0 +1,26 @@
+esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/packet.c.obj: \
+ /home/sedra/esp-idf-v4.4.4/components/esp_gdbstub/src/packet.c \
+ /home/sedra/esp-idf-v4.4.4/components/esp_gdbstub/private_include/esp_gdbstub_common.h \
+ /home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/lib/gcc/xtensa-esp32-elf/8.4.0/include/stdint.h \
+ /home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/xtensa-esp32-elf/sys-include/stdint.h \
+ /home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/xtensa-esp32-elf/sys-include/machine/_default_types.h \
+ /home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/xtensa-esp32-elf/sys-include/sys/features.h \
+ /home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/xtensa-esp32-elf/sys-include/_newlib_version.h \
+ /home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/xtensa-esp32-elf/sys-include/sys/_intsup.h \
+ /home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/xtensa-esp32-elf/sys-include/sys/_stdint.h \
+ /home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/lib/gcc/xtensa-esp32-elf/8.4.0/include/stddef.h \
+ /home/sedra/.espressif/tools/xtensa-esp32-elf/esp-2021r2-patch5-8.4.0/xtensa-esp32-elf/lib/gcc/xtensa-esp32-elf/8.4.0/include/stdbool.h \
+ /home/sedra/esp-idf-v4.4.4/components/esp_gdbstub/esp32/gdbstub_target_config.h \
+ /home/sedra/esp-idf-v4.4.4/components/esp_gdbstub/xtensa/esp_gdbstub_arch.h \
+ /home/sedra/esp-idf-v4.4.4/components/freertos/port/xtensa/include/freertos/xtensa_context.h \
+ /home/sedra/esp-idf-v4.4.4/components/xtensa/include/xtensa/xtensa_context.h \
+ /home/sedra/esp-idf-v4.4.4/components/xtensa/esp32/include/xtensa/config/tie.h \
+ /home/sedra/esp-idf-v4.4.4/components/xtensa/include/xtensa/corebits.h \
+ /home/sedra/esp-idf-v4.4.4/components/xtensa/esp32/include/xtensa/config/system.h \
+ /home/sedra/esp-idf-v4.4.4/components/xtensa/include/xtensa/xtruntime-frames.h \
+ /home/sedra/esp-idf-v4.4.4/components/xtensa/esp32/include/xtensa/config/core.h \
+ /home/sedra/esp-idf-v4.4.4/components/xtensa/include/xtensa/hal.h \
+ /home/sedra/esp-idf-v4.4.4/components/xtensa/include/xtensa/xtensa-versions.h \
+ /home/sedra/esp-idf-v4.4.4/components/xtensa/esp32/include/xtensa/config/core-isa.h \
+ /home/sedra/esp-idf-v4.4.4/components/xtensa/esp32/include/xtensa/config/core-matmap.h \
+ /home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/ota_bridge/build/config/sdkconfig.h

@@ -1,0 +1,9 @@
+dependencies:
+  idf:
+    component_hash: null
+    source:
+      type: idf
+    version: 4.4.4
+manifest_hash: bddae7706a940888ec0089eeaaf426771978bd29622f9e5ca5d9c64df7eec523
+target: esp32
+version: 1.0.0

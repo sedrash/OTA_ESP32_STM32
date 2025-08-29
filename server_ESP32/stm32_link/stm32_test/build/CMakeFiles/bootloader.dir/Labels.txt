@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/stm32_test/build/CMakeFiles/bootloader
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/stm32_test/build/CMakeFiles/bootloader.rule
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/stm32_test/build/CMakeFiles/bootloader-complete.rule
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/stm32_test/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/stm32_test/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/stm32_test/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/stm32_test/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/stm32_test/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/stm32_test/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/sedra/Documents/projet_KU/OTA_ESP32_STM32/server_ESP32/stm32_link/stm32_test/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

@@ -1,0 +1,35 @@
+11:13:14 **** Incremental Build of configuration Debug for project comm_test_01 ****
+make -j16 all 
+arm-none-eabi-size  comm_test_01.elf 
+   text	   data	    bss	    dec	    hex	filename
+  48317	    480	   2152	  50949	   c705	comm_test_01.elf
+Finished building: default.size.stdout
+ 
+11:13:31 **** Incremental Build of configuration Debug for project comm_test_01 ****
+make -j16 all 
+arm-none-eabi-size  comm_test_01.elf 
+   text	   data	    bss	    dec	    hex	filename
+  48317	    480	   2152	  50949	   c705	comm_test_01.elf
+Finished building: default.size.stdout
+ 
+11:13:36 **** Incremental Build of configuration Debug for project comm_test_01 ****
+make -j16 all 
+arm-none-eabi-size  comm_test_01.elf 
+   text	   data	    bss	    dec	    hex	filename
+  48317	    480	   2152	  50949	   c705	comm_test_01.elf
+Finished building: default.size.stdout
+ 
+11:14:04 **** Incremental Build of configuration Debug for project comm_test_01 ****
+make -j16 all 
+arm-none-eabi-size  comm_test_01.elf 
+   text	   data	    bss	    dec	    hex	filename
+  48317	    480	   2152	  50949	   c705	comm_test_01.elf
+Finished building: default.size.stdout
+ 
+12:05:01 **** Incremental Build of configuration Debug for project comm_test_01 ****
+make -j16 all 
+arm-none-eabi-size  comm_test_01.elf 
+   text	   data	    bss	    dec	    hex	filename
+  48317	    480	   2152	  50949	   c705	comm_test_01.elf
+Finished building: default.size.stdout
+ 
