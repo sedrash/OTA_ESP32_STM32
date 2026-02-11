@@ -4,7 +4,7 @@ import struct
 import time
 
 MDNS_HOST = "esp32.local"
-FALLBACK_IP = "192.168.0.180"
+FALLBACK_IP = "172.16.101.116"
 PORT = 1234
 FW_FILE = "firmware/firmware.bin"
 

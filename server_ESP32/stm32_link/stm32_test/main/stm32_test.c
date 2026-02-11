@@ -15,8 +15,8 @@
 #include <arpa/inet.h>
 #include <unistd.h>
 
-#define WIFI_SSID "TeachableNetwork"
-#define WIFI_PASS "KULeuven8200"
+#define WIFI_SSID "LAB_02.85"
+#define WIFI_PASS "W!r3L3ss"
 
 #define PORT 1234
 

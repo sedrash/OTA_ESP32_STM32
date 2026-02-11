@@ -11,8 +11,8 @@
 #include "nvs_flash.h"
 
 #define TAG "OTA_SERVER"
-#define WIFI_SSID "TeachableNetwork"
-#define WIFI_PASS "KULeuven8200"
+#define WIFI_SSID "LAB_02.85"
+#define WIFI_PASS "W!r3L3ss"
 #define TCP_PORT 1234
 #define BUF_SIZE 1024
 
